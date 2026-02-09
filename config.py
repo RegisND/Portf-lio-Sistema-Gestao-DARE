@@ -1,0 +1,72 @@
+import os
+from datetime import datetime
+
+# 🗂️ Pastas locais
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+ARCHIVED_FOLDER = os.path.join(BASE_DIR, "archived_folder")
+CONSOLIDATED_FOLDER = os.path.join(BASE_DIR, "consolidated_folder")
+EXTRACTION_ERROR = os.path.join(BASE_DIR, "extraction_error")
+INPUT_FOLDER = os.path.join(BASE_DIR, "input_folder")
+PENDING_VALIDATION = os.path.join(BASE_DIR, "pending_validation")
+PROCESSED_FOLDER = os.path.join(BASE_DIR, "processed_folder")
+VALIDATION_ERROR = os.path.join(BASE_DIR, "validation_error")
+
+
+ACCESS_DB_NAME = "DARES.accdb"
+ACCESS_DB = os.path.join(BASE_DIR, "database", ACCESS_DB_NAME)
+
+# 🧾 Caminhos externos trabalho
+POPPLER_PATH = r"[CAMINHO DO ARQUIVO BIN DO POPPLER]"
+TESSERACT_PATH = r"[CAMINHO DO EXECUTÁVEL DO TESSERACT]"
+EDGE_DRIVER_PATH = r"[CAMINHO PARA DRIVER DO EDGE]"
+
+# 🧾 Caminhos externos residência
+# POPPLER_PATH = r"[CAMINHO DO ARQUIVO BIN DO POPPLER]"
+# TESSERACT_PATH = r"[CAMINHO DO EXECUTÁVEL DO TESSERACT]"
+# EDGE_DRIVER_PATH = r"[CAMINHO PARA DRIVER DO EDGE]"
+
+# --- CAMINHOS DE REDE (DESTINO FINAL) ---
+NETWORK_ROOT_FOLDER = r"[CAMINHO DA PASTA ROOT]"
+
+# 🌐 Portal da Fazenda
+FAZENDA_URL = "[URL DA TELA DE LOGIN DO SITE DA FAZENDA]"
+
+# 🌐 SIAM
+SIAM_URL = "[URL DA TELA DE LOGIN]"
+SIAM_USER = "[USUÁRIO DO SISTEMA INTERNO]"
+SIAM_PASS = "[SENHA DE ACESSOA AO SISTEMA INTERNO]"
+SISTEMA = "[URL DO SISTEMA INTERNO]"
+PROX_TELA = "[CÓDIGO DA TELA DE CONSULTA DE DARES]"
+
+# 🧭 Parâmetros
+TIMEOUT = 15
+DPI = 300
+HEADLESS = False
+DETACH_BROWSER = True
+
+# 📅 Datas
+today = datetime.today()
+MONTH = today.strftime("%m")
+MONTH_NAME = today.strftime("%B").capitalize()
+DAY = today.strftime("%d-%m-%Y")
+
+# 📁 Rede
+NETWORK_DRIVE = r"[CAMINHO DA PASTA DESTINO DOS ARQUIVOS TRATADOS NA REDE]"
+MONTH_FOLDER = os.path.join(NETWORK_DRIVE, f"{int(MONTH)} - {MONTH_NAME}")
+DAY_FOLDER = os.path.join(MONTH_FOLDER, "Arquivos", DAY)
+
+# --- CONFIGURAÇÕES PRODIGE ---
+PRODIGI_URL = "[URL DO SISTEMA PRODIGI]"
+PRODIGI_USER = "[USUÁRIO AQUI]"
+PRODIGI_PASS = "[SENHA DE ACESSO AO SISTEMA AQUI]"
+
+# DADOS DO PROCESSO DE DESTINO NO PRODIGE
+PROCESSO_DESTINO_UNIDADE = "[UNIDADE DO PROCESSO AQUI]"
+PROCESSO_DESTINO_DARE = "[NÚMERO DO PROCESSO DARE AQUI]"
+PROCESSO_DESTINO_ANO = "[ANO VIGENTE]"
+DEPARTAMENTO_DESTINO = "[CÓDIGO DO DEPARTAMENTO DESTINO AQUI]" # ou o nome exato que funciona na busca
+
+
+
+
+

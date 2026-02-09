@@ -1,0 +1,21 @@
+# Ignorar ambiente virtual (ajuste o nome se o seu for diferente)
+venv/
+env/
+.conda/
+
+# Ignorar arquivos de cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignorar banco de dados Access (MUITO IMPORTANTE!)
+*.accdb
+*.mdb
+*.laccdb
+
+# Ignorar arquivos de sistema operacional
+.DS_Store
+Thumbs.db
+
+# Ignorar segredos (se tivéssemos um arquivo .env com senhas)
+.env
